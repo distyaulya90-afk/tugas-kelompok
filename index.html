@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Komorebi Matcha | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body>
+    <nav>
+        <div class="logo">KOMOREBI<span>抹茶</span></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="kontak.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <video autoplay muted loop id="bgVideo">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-japanese-tea-ceremony-preparation-43032-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>侘寂 Wabi-Sabi</h1>
+            <p>Premium Matcha & Artisan Mochi</p>
+        </div>
+    </header>
+
+    <section id="products">
+        <div class="section-title"><h2>Pricelist & Products</h2></div>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide product-card">
+                    <img src="images/latte.jpg" alt="Latte">
+                    <div class="p-info">
+                        <h4>Ceremonial Latte</h4>
+                        <p class="price">Rp 18.000</p>
+                    </div>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="images/ms.jpg" alt="Cold Brew">
+                    <div class="p-info">
+                        <h4>Matcha Strawberry</h4>
+                        <p class="price">Rp 22.000</p>
+                    </div>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="images/matca.jpg" alt="Mochi Red Bean">
+                    <div class="p-info">
+                        <h4>Ichigo Daifuku</h4>
+                        <p class="price">Rp 12.000</p>
+                    </div>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="images/lava.jpg" alt="Matcha Mochi">
+                    <div class="p-info">
+                        <h4>Matcha Lava Mochi</h4>
+                        <p class="price">Rp 10.000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section style="background: rgba(0,0,0,0.2);">
+        <div class="section-title"><h2>The Tea Masters</h2></div>
+        <div class="team-grid">
+            <div class="team-card">
+                <img src="images/kenji.jpg" alt="Master">
+                <h3>KENJI SATO</h3>
+                <p>Lead Tea Master (Uji Certified)</p>
+            </div>
+            <div class="team-card">
+                <img src="images/WhatsApp Image 2026-05-07 at 13.32.05.jpeg" alt="Chef">
+                <h3>SEPTIANI SIVA</h3>
+                <p>Artisan Mochi Specialist</p>
+            </div>
+            <div class="team-card">
+                <img src="images/WhatsApp Image 2026-05-07 at 13.32.27.jpeg" alt="Service">
+                <h3>DISTY AULYA</h3>
+                <p>Hospitality Manager</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Komorebi Matcha House. Autentisitas dalam setiap sesapan.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 3, spaceBetween: 30, loop: true,
+            autoplay: { delay: 3000 },
+            pagination: { el: ".swiper-pagination", clickable: true },
+        });
+    </script>
+</body>
+</html>
